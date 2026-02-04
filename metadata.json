@@ -1,0 +1,5 @@
+{
+  "name": "SignalBoard",
+  "description": "A capital-weighted signal market on the Stacks blockchain. Publish signals, stake STX, and determine outcomes through capital allocation.",
+  "requestFramePermissions": []
+}
